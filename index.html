@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Windy's Recipes</title>
+
+    <meta name="theme-color" content="#426b51">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Top Menu Bar -->
+    <header id="topBar">
+        <div id="appLogo">
+            <img src="icons/icon-1254.png" alt="Recipe Book">
+            <span id="appVersion"></span>
+        </div>
+
+        <select id="recipeSelect" aria-label="Select recipe">
+            <option value="">Select a recipe</option>
+        </select>
+    </header>
+
+    <!-- Recipe Book -->
+    <div id="recipeBook">
+
+        <!-- Recipe Page -->
+        <main id="recipePage">
+
+            <!-- Table of Contents -->
+            <div class="tocContent" hidden>
+                <h1 class="recipeTitle">Table of Contents</h1>
+                <div class="tocList"></div>
+            </div>
+
+            <!-- Recipe Content -->
+            <div class="recipeContent">
+
+                <h1 id="recipeTitle" class="recipeTitle"></h1>
+
+                <img id="recipeImage" class="recipeImage" alt="" hidden>
+
+                <!-- Adjustable Servings -->
+                <div class="servingsControl" hidden>
+
+                    <span class="servingsCount"></span>
+
+                    <div class="servingsRow">
+
+                        <button type="button" class="servingsBtn"
+                                data-action="decrease"
+                                aria-label="Decrease servings">&minus;</button>
+
+                        <button type="button" class="servingsBtn"
+                                data-action="half"
+                                aria-label="Halve servings">Half</button>
+
+                        <button type="button" class="servingsBtn"
+                                data-action="double"
+                                aria-label="Double servings">Double</button>
+
+                        <button type="button" class="servingsBtn"
+                                data-action="increase"
+                                aria-label="Increase servings">+</button>
+
+                    </div>
+
+                    <button type="button" class="resetServings"
+                            data-action="reset">↻ Reset servings</button>
+
+                </div>
+
+                <div id="recipeInfo" class="recipeInfo"></div>
+
+                <!-- Ingredients Section -->
+                
+                <section id="ingredientsSection" class="recipeCard ingredientsCard">
+                    <h2>Ingredients</h2>
+                    <ul id="ingredientsList"></ul>
+                </section>
+
+                <section id="instructionsSection" class="recipeCard instructionsCard">
+                    <h2>Instructions</h2>
+                    <ol id="instructionsList"></ol>
+                </section>
+
+                <section id="notesSection" hidden>
+                    <h2>Notes</h2>
+                    <p id="recipeNotes"></p>
+                </section>
+
+            </div>
+
+        </main>
+
+        <!-- Adjacent Recipe Page -->
+        <div id="adjacentPage" aria-hidden="true" inert></div>
+
+        <!-- Page Turn Shadow -->
+        <div id="pageShadow"></div>
+
+    </div>
+
+    <!-- Page Navigation -->
+    <footer id="pageNavigation" hidden>
+        <button id="prevBtn" aria-label="Previous recipe">&#10094;</button>
+
+        <span id="pageNumber">0 / 0</span>
+
+        <button id="nextBtn" aria-label="Next recipe">&#10095;</button>
+    </footer>
+
+</body>
+</html>
