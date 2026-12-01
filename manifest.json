@@ -1,6 +1,6 @@
 {
 "name":"Windy's Recipes",
-"short_name":"Recipes",
+"short_name":"Windy's Recipes",
 "description":"Windy's favorite recipes",
 "start_url":"./index.html",
 "scope":"./",
