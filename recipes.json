@@ -1,4 +1,3 @@
-
 [
   {
     "id": 1,
@@ -19,7 +18,7 @@
       "1 1/2 cups all-purpose flour"
     ],
     "instructions": [
-      "Preheat oven to 350°F.",
+      "Preheat oven to 350\u00b0F.",
       "Mash the bananas in a mixing bowl.",
       "Stir in the melted butter.",
       "Mix in the sugar, egg, and vanilla extract.",
@@ -53,5 +52,97 @@
       "Serve warm with maple syrup."
     ],
     "notes": "Thick slices of bread work best."
+  },
+  {
+    "id": 3,
+    "title": "Cranberry Macadamia Butter Cookies",
+    "category": "Cookies",
+    "image": "Cranberry Macadamia Butter Cookies.jpg",
+    "servings": 40,
+    "prepTime": null,
+    "cookTime": 16,
+    "ingredients": [
+      "3 sticks salted butter (softened for 25 seconds in microwave)",
+      "3/4 cup sugar",
+      "2 egg yolks",
+      "1 cup finely chopped macadamia nuts",
+      "1/2 cup finely chopped dried cranberries",
+      "1 tsp vanilla paste or extract",
+      "2 1/2 cups flour",
+      "1/2 cup almond flour"
+    ],
+    "instructions": [
+      "Preheat oven to 375\u00b0F.",
+      "Cream the butter.",
+      "Add sugar, unbeaten egg yolks, and vanilla. Mix until creamy.",
+      "Add both flours, cranberries, and macadamia nuts. Mix thoroughly.",
+      "Form dough into small balls and press down with a fork.",
+      "Bake for 16 minutes, then remove from pan to a wire rack for cooling."
+    ],
+    "notes": ""
+  },
+  {
+    "id": 4,
+    "title": "Double Chocolate Chip Cookies with Nuts",
+    "category": "Cookies",
+    "image": "",
+    "servings": 36,
+    "prepTime": null,
+    "cookTime": 16,
+    "ingredients": [
+      "200 g cold butter",
+      "130 g brown sugar",
+      "1/2 cup granulated sugar",
+      "2 eggs",
+      "1 tsp vanilla extract",
+      "1/2 tsp salt",
+      "1 tsp baking soda",
+      "1 tsp baking powder",
+      "2 cups dark chocolate chips",
+      "2 1/2 cups all-purpose flour",
+      "1/2 cup ground oatmeal",
+      "2 cups chopped nuts of your choice"
+    ],
+    "instructions": [
+      "Cream the cold butter and sugars together in a mixer until well combined.",
+      "Add the eggs one at a time, mixing after each addition. Then mix in the vanilla extract.",
+      "In a separate bowl, whisk together the flour, baking soda, baking powder, salt, and ground oatmeal.",
+      "Add the dry ingredients to the wet ingredients and mix on low speed until just combined.",
+      "Fold in the chocolate and chopped nuts.",
+      "Chill the dough for 2 hours before baking.",
+      "Preheat the oven to 356\u00b0F (180\u00b0C) and bake for 16 minutes, or until the edges are lightly golden."
+    ],
+    "notes": "For the original batch, the 2 cups of dark chocolate chips may be replaced with 1 cup chopped dark chocolate bark and 1 cup dark chocolate chips."
+  },
+  {
+    "id": 5,
+    "title": "Cranberry Apple Walnut Muffins",
+    "category": "Muffins",
+    "image": "Cranberry Apple Walnut Muffins.jpg",
+    "servings": 12,
+    "prepTime": null,
+    "cookTime": 30,
+    "ingredients": [
+      "2 1/2 cups all-purpose flour",
+      "1 tsp baking soda",
+      "1/2 tsp salt",
+      "1 egg",
+      "1 cup buttermilk",
+      "1/2 cup butter, melted",
+      "1 tsp vanilla extract",
+      "1 1/2 cups packed brown sugar",
+      "2 cups diced apples",
+      "1 cup chopped walnuts",
+      "1 cup frozen cranberries"
+    ],
+    "instructions": [
+      "Preheat oven to 375\u00b0F.",
+      "In a large bowl, stir together flour, baking soda, and salt.",
+      "In a separate bowl, mix together the egg, butter, milk, vanilla extract, and brown sugar until the sugar has dissolved.",
+      "Pour into the flour mixture and add the diced apples, cranberries, and walnuts. Stir just until everything is blended.",
+      "Spoon into the prepared muffin tin and fill the cups to the top.",
+      "Bake for 30 minutes."
+    ],
+    "notes": "Soy milk may be used instead of buttermilk. Pecans or hazelnuts may be used instead of walnuts. Yield: 12 muffins."
   }
 ]
