@@ -1,4 +1,4 @@
-const CACHE_NAME = "WindysRecipes-v1.01";
+const CACHE_NAME = "WindysRecipes-v1.02";
 
 const CACHE_FILES = [
   "./",
