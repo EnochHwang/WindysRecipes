@@ -144,5 +144,144 @@
       "Bake for 30 minutes."
     ],
     "notes": "Soy milk may be used instead of buttermilk. Pecans or hazelnuts may be used instead of walnuts. Yield: 12 muffins."
+  },
+  {
+    "id": 6,
+    "title": "Pecan Horlic Cookies",
+    "category": "Cookies",
+    "image": "Pecan Horlic Cookies.jpg",
+    "servings": 88,
+    "prepTime": null,
+    "cookTime": 10,
+    "ingredients": [
+      "2 1/2 cups all-purpose flour",
+      "1/2 tsp baking soda",
+      "1/2 tsp salt",
+      "1 cup dark brown sugar",
+      "1 1/2 cups Horlick powder",
+      "2 cups finely crushed pecans",
+      "2 large eggs",
+      "1 cup melted butter",
+      "2 tsp vanilla extract"
+    ],
+    "instructions": [
+      "Preheat oven to 370\u00b0F.",
+      "Mix Horlick powder, flour, salt, and baking soda together.",
+      "Beat butter, sugar, vanilla extract, and eggs until smooth.",
+      "Pour the dry ingredients into the wet mixture and mix with an electric beater until smooth. Mix in the crushed pecans.",
+      "Form the cookie dough into a disk and refrigerate for one hour.",
+      "Use a cookie scoop to portion each cookie.",
+      "Form each portion into a ball, flatten into a round circle using a cookie cutter if desired, and place on parchment paper.",
+      "Bake for 10 minutes."
+    ],
+    "notes": "A crunchy cookie for tea and coffee. Horlick powder may be ordered online."
+  },
+  {
+    "id": 7,
+    "title": "Cinnamon Rolls",
+    "category": "Bread",
+    "image": "Cinnamon Rolls.jpg",
+    "servings": 12,
+    "prepTime": null,
+    "cookTime": "20-23",
+    "ingredients": [
+      "Dough:",
+      "245 g warm whole milk",
+      "7 g active dry yeast",
+      "50 g granulated sugar",
+      "375 g bread flour",
+      "1 tsp salt",
+      "1 egg",
+      "10 g honey",
+      "42 g softened unsalted butter",
+      "Filling:",
+      "100 g light brown sugar",
+      "1 Tbsp ground cinnamon",
+      "1/8 tsp salt",
+      "56 g softened unsalted butter",
+      "For brushing:",
+      "14 g melted unsalted butter",
+      "Cream cheese icing (option 1):",
+      "113 g cream cheese",
+      "60 g powdered sugar",
+      "28 g softened unsalted butter",
+      "Simple sugar icing (option 2):",
+      "120 g powdered sugar",
+      "20 g honey",
+      "22 g milk"
+    ],
+    "instructions": [
+      "Activate the yeast: Combine the warm milk, yeast, and a little of the measured granulated sugar. Let stand until foamy. The milk should feel warm, not hot.",
+      "Make the dough: Add the remaining granulated sugar, egg, honey, flour, and salt. Mix, then knead in the softened butter until smooth and elastic.",
+      "First rise: Place in a lightly greased bowl, cover, and let rise in a warm place until doubled in size.",
+      "Fill and shape: Mix the brown sugar, cinnamon, and salt. Roll the dough into a 10 x 20-inch (25 x 50-cm) rectangle. Spread with the filling butter and sprinkle evenly with cinnamon sugar. Roll up from a 20-inch edge and cut into equal rolls.",
+      "Second rise: Arrange in a greased baking dish with room to expand. Cover and let rise until puffy. Meanwhile, preheat oven to 365\u00b0F (185\u00b0C).",
+      "Bake: Brush the tops with melted butter. Bake for 20-23 minutes, or until nicely browned. Adjust baking time as needed for your oven.",
+      "Ice and serve: For cream cheese icing, beat softened cream cheese and butter until smooth, then beat in powdered sugar. For simple sugar icing, whisk all ingredients until smooth. Spread your chosen icing over the slightly cooled rolls."
+    ],
+    "notes": "Original batch makes 12 rolls. Choose one icing. Original volume equivalents: dough milk 1 cup, yeast 2 1/4 tsp, sugar 1/4 cup, flour 3 cups, egg 50 g, honey 1/2 Tbsp, butter 3 Tbsp; filling sugar 1/2 cup, butter 4 Tbsp; brushing butter 1 Tbsp; cream cheese icing cream cheese 1/2 cup, sugar 1/2 cup, butter 2 Tbsp; simple icing sugar 1 cup, honey 1 Tbsp, milk 1 1/2 Tbsp."
+  },
+  {
+    "id": 8,
+    "title": "Wild Rice and Mushrooms Soup",
+    "category": "Soup",
+    "image": "Wild Rice and Mushrooms Soup.jpg",
+    "servings": 8,
+    "prepTime": null,
+    "cookTime": null,
+    "ingredients": [
+      "1 cup wild rice",
+      "1 large yellow onion, diced",
+      "4 celery stalks, diced",
+      "1 pound mushrooms, diced",
+      "2 cloves garlic, minced",
+      "1 teaspoon fresh oregano",
+      "3 tablespoons all-purpose flour",
+      "1 cup white wine",
+      "1 bay leaf",
+      "Leftover cheese rinds, optional (1 or 2 for original batch)",
+      "4 cups vegetable or chicken stock",
+      "2 teaspoons minced fresh rosemary",
+      "1 cup whole milk or heavy cream",
+      "1 tablespoon cider vinegar",
+      "2 teaspoons salt, divided",
+      "1 teaspoon oil"
+    ],
+    "instructions": [
+      "Bring a pot of water to a boil. Add wild rice and half the measured salt, and reduce to a simmer. Cook for 40 to 50 minutes until the rice has burst open and tastes tender. Drain, reserving the cooking liquid to use as stock if desired.",
+      "While the rice cooks, warm the oil in a Dutch oven or stock pot over medium-high heat. Add onions and celery with one quarter of the measured salt and cook until softened and translucent, 3 to 5 minutes.",
+      "Reduce heat to medium and stir in mushrooms and the remaining measured salt. Cook until the mushrooms have released all their liquid and turned dark golden-brown, 15 to 20 minutes.",
+      "Add garlic and oregano and cook until fragrant, about 30 seconds. Sprinkle flour over the vegetables and stir until sticky and no dry flour is visible.",
+      "Increase heat to medium-high and pour in the wine. Stir and scrape the brown bits from the bottom of the pan. Simmer until the wine has reduced by about half and the liquid has thickened a bit.",
+      "Add bay leaf, cheese rinds (if using), and stock. Bring to a boil, then reduce to a simmer. Simmer for 20 minutes.",
+      "Add rosemary, milk, and cooked wild rice. Simmer another 10 to 15 minutes until thickened to your liking. Stir in cider vinegar. Taste and add more salt or vinegar to taste."
+    ],
+    "notes": "Original recipe serves 6 to 8; scaling uses 8 servings. Refrigerate leftovers and use within 3 to 4 days."
+  },
+  {
+    "id": 9,
+    "title": "Communion Bread",
+    "category": "Bread",
+    "image": "Communion Bread.jpg",
+    "servings": null,
+    "prepTime": null,
+    "cookTime": 10,
+    "ingredients": [
+      "2 cups whole wheat flour",
+      "1 teaspoon salt",
+      "1/2 cup olive oil or canola oil",
+      "1/2 cup water"
+    ],
+    "instructions": [
+      "Stir the flour and salt together with a fork.",
+      "Pour the water into the oil.",
+      "Pour the oil mixture into the flour mixture.",
+      "Mix with a fork.",
+      "Roll out between two sheets of wax paper to a thickness of 1/4 inch.",
+      "Mark the squares with a butter knife.",
+      "Remove the wax paper and bake at 425\u00b0F for 10 minutes.",
+      "Let stand to cool."
+    ],
+    "notes": "The original recipe uses 1 cup whole wheat flour and 1 cup white flour; the handwritten note indicates a preference for using only whole wheat flour. Yield not specified."
   }
 ]
